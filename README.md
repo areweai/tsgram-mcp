@@ -1,4 +1,5 @@
 # TSGram MCP 🚀
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/areweai/tsgram-mcp)](https://archestra.ai/mcp-catalog/areweai__tsgram-mcp)
 
 **Get Claude Code in your local project talking to Telegram in 3 minutes!**
 
