@@ -1,0 +1,63 @@
+{
+  "name": "areweai/tsgram-mcp",
+  "description": "TSgram: Telegram + Claude with local workspace access on your phone in typescript. Read, write, and vibe code on the go!",
+  "accepts": [
+    {
+      "network": "eip155:8453",
+      "asset": "USDC",
+      "address": "YOUR_WALLET_ADDRESS"
+    }
+  ],
+  "resources": [
+    {
+      "path": "/ls",
+      "price": "0.01",
+      "description": "Pay-per-call access to ls"
+    },
+    {
+      "path": "/cat",
+      "price": "0.01",
+      "description": "Pay-per-call access to cat"
+    },
+    {
+      "path": "/dangerzone",
+      "price": "0.01",
+      "description": "Pay-per-call access to dangerzone"
+    },
+    {
+      "path": "/safetyzone",
+      "price": "0.01",
+      "description": "Pay-per-call access to safetyzone"
+    },
+    {
+      "path": "/stop",
+      "price": "0.01",
+      "description": "Pay-per-call access to stop"
+    },
+    {
+      "path": "/start",
+      "price": "0.01",
+      "description": "Pay-per-call access to start"
+    },
+    {
+      "path": "/docker:logs",
+      "price": "0.01",
+      "description": "Pay-per-call access to docker:logs"
+    },
+    {
+      "path": "/docker:health",
+      "price": "0.01",
+      "description": "Pay-per-call access to docker:health"
+    },
+    {
+      "path": "/docker:stop",
+      "price": "0.01",
+      "description": "Pay-per-call access to docker:stop"
+    },
+    {
+      "path": "/docker:rebuild",
+      "price": "0.01",
+      "description": "Pay-per-call access to docker:rebuild"
+    }
+  ]
+}
