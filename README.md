@@ -14,6 +14,10 @@ TSGram MCP connects Claude Code sessions to Telegram using TS/Node/Docker/cli-ut
 - Modern local web dashboard to manage bots from localhost 
 - Local means local! If your computer is offline, so are your bots.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/areweai-tsgram-mcp).
+
 ## Quick Start (3 Minutes)
 
 ### 🤖 AI Agent Enhanced Setup (Recommended!)
